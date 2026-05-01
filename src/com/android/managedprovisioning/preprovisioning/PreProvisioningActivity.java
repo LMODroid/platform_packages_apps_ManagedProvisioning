@@ -642,7 +642,8 @@ public class PreProvisioningActivity extends Hilt_PreProvisioningActivity implem
 
 
         String dialogMessageRes = data.getStringExtra(EXTRA_ERROR_MESSAGE_RES);
-        LazyStringResource dialogMessage = !dialogMessageRes.isEmpty() ? LazyStringResource.of(
+        LazyStringResource dialogMessage = !TextUtils.isEmpty(dialogMessageRes)
+                ? LazyStringResource.of(
                 dialogMessageRes) : LazyStringResource.of(R.string.contact_your_admin_for_help);
 
 
