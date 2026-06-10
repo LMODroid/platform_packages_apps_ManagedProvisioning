@@ -87,6 +87,7 @@
 
     <application
         android:name=".ManagedProvisioningApplication"
+        android:allowBackup="false"
         android:allowClearUserData="false"
         android:hardwareAccelerated="true"
         android:label="@string/app_label"
