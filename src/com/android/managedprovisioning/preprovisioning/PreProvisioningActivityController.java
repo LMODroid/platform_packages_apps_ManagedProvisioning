@@ -113,6 +113,7 @@ import com.android.managedprovisioning.model.ProvisioningParams;
 import com.android.managedprovisioning.model.ProvisioningParams.FlowType;
 import com.android.managedprovisioning.parser.DisclaimerParser;
 import com.android.managedprovisioning.parser.DisclaimersParserImpl;
+import com.android.managedprovisioning.parser.ExtrasProvisioningDataParser;
 import com.android.managedprovisioning.preprovisioning.PreProvisioningViewModel.DefaultConfig;
 import com.android.managedprovisioning.preprovisioning.PreProvisioningViewModel.PreProvisioningViewModelFactory;
 import com.android.managedprovisioning.provisioning.Constants;
@@ -479,7 +480,11 @@ public class PreProvisioningActivityController {
         }
         ProvisionLogger.logi("Start logging provisioning extras");
         for (String key : extras.keySet()) {
-            ProvisionLogger.logi("Extra key: " + key + ", extra value: " + extras.get(key));
+            if (ExtrasProvisioningDataParser.isSafeToLog(key)) {
+                ProvisionLogger.logi("Extra key: " + key + " value: " + extras.get(key));
+            } else {
+                ProvisionLogger.logi("Extra key: " + key);
+            }
         }
         ProvisionLogger.logi("Finish logging provisioning extras");
     }

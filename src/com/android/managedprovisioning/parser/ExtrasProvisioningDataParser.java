@@ -356,6 +356,47 @@ public class ExtrasProvisioningDataParser implements ProvisioningDataParser {
         return shorterExtras;
     }
 
+    private static final Set<String> SAFE_LOGGABLE_EXTRAS = new HashSet<>();
+    static {
+        Set<String> safeLongExtras = new HashSet<>(Arrays.asList(
+                EXTRA_PROVISIONING_TIME_ZONE,
+                EXTRA_PROVISIONING_LOCAL_TIME,
+                EXTRA_PROVISIONING_LOCALE,
+                EXTRA_PROVISIONING_SKIP_ENCRYPTION,
+                EXTRA_PROVISIONING_LEAVE_ALL_SYSTEM_APPS_ENABLED,
+                EXTRA_PROVISIONING_SKIP_EDUCATION_SCREENS,
+                EXTRA_PROVISIONING_USE_MOBILE_DATA,
+                EXTRA_PROVISIONING_DEVICE_ADMIN_PACKAGE_NAME,
+                EXTRA_PROVISIONING_DEVICE_ADMIN_COMPONENT_NAME,
+                EXTRA_PROVISIONING_DEVICE_ADMIN_MINIMUM_VERSION_CODE,
+                EXTRA_PROVISIONING_SUPPORTED_MODES,
+                EXTRA_PROVISIONING_RETURN_BEFORE_POLICY_COMPLIANCE,
+                EXTRA_PROVISIONING_SENSORS_PERMISSION_GRANT_OPT_OUT,
+                EXTRA_PROVISIONING_KEEP_ACCOUNT_ON_MIGRATION,
+                EXTRA_PROVISIONING_WIFI_SECURITY_TYPE,
+                EXTRA_PROVISIONING_WIFI_HIDDEN,
+                EXTRA_PROVISIONING_WIFI_PROXY_PORT,
+                EXTRA_PROVISIONING_WIFI_PROXY_BYPASS,
+                EXTRA_PROVISIONING_WIFI_EAP_METHOD,
+                EXTRA_PROVISIONING_WIFI_PHASE2_AUTH,
+                EXTRA_PROVISIONING_ALLOW_OFFLINE
+        ));
+        SAFE_LOGGABLE_EXTRAS.addAll(safeLongExtras);
+        for (String longExtra : safeLongExtras) {
+            String shortExtra = getShortExtraNames(longExtra);
+            if (shortExtra != null) {
+                SAFE_LOGGABLE_EXTRAS.add(shortExtra);
+            }
+        }
+    }
+
+    /**
+     * Returns whether the given provisioning extra key is safe to log.
+     */
+    public static boolean isSafeToLog(String key) {
+        return SAFE_LOGGABLE_EXTRAS.contains(key);
+    }
+
     private final Utils mUtils;
     private final ParserUtils mParserUtils;
     private final SettingsFacade mSettingsFacade;
