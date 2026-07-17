@@ -16,6 +16,7 @@
 
 package com.android.managedprovisioning.common;
 
+import static android.content.pm.PackageManager.MATCH_ANY_USER;
 import static android.content.pm.PackageManager.MATCH_HIDDEN_UNTIL_INSTALLED_COMPONENTS;
 import static android.content.pm.PackageManager.MATCH_UNINSTALLED_PACKAGES;
 
@@ -117,7 +118,8 @@ public class UtilsTest extends AndroidTestCase {
                 MATCH_UNINSTALLED_PACKAGES, TEST_USER_ID))
                 .thenReturn(new ParceledListSlice<>(systemApps));
         when(mockIPackageManager.getInstalledApplications(
-                MATCH_UNINSTALLED_PACKAGES | MATCH_HIDDEN_UNTIL_INSTALLED_COMPONENTS, TEST_USER_ID))
+                MATCH_UNINSTALLED_PACKAGES | MATCH_HIDDEN_UNTIL_INSTALLED_COMPONENTS
+                        | MATCH_ANY_USER, TEST_USER_ID))
                 .thenReturn(new ParceledListSlice<>(systemAppsWithHiddenUntilInstalled));
 
         // WHEN requesting the current system apps
