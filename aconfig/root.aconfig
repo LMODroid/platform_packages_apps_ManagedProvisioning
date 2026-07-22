@@ -26,13 +26,6 @@ flag {
 }
 
 flag {
-  name: "terms_view_accessibility_enabled"
-  namespace: "enterprise"
-  description: "Enable Expand/Collapse accessibility announcement for terms view"
-  bug: "386329540"
-}
-
-flag {
   name: "enable_passing_suw_extras_to_service"
   namespace: "enterprise"
   description: "Enables passing suw extras from the activity to the service which launches the dpc."

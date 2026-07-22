@@ -38,7 +38,6 @@ import com.android.managedprovisioning.common.AccessibilityContextMenuMaker;
 import com.android.managedprovisioning.common.ClickableSpanFactory;
 import com.android.managedprovisioning.common.StylerHelper;
 import com.android.managedprovisioning.common.Utils;
-import com.android.managedprovisioning.flags.Flags;
 import com.android.managedprovisioning.preprovisioning.terms.TermsDocument;
 
 import com.google.android.setupdesign.util.DescriptionStyler;
@@ -161,9 +160,7 @@ public class TermsListAdapter extends RecyclerView.Adapter<TermsListAdapter.Term
     }
 
     private void updateViewsForExpandedState(boolean expanded, TermsViewHolder viewHolder) {
-        if (Flags.termsViewAccessibilityEnabled()) {
-            updateViewAccessibility(expanded, viewHolder.itemView);
-        }
+        updateViewAccessibility(expanded, viewHolder.itemView);
         viewHolder.mDisclaimerContentContainer.setVisibility(expanded ? View.VISIBLE : View.GONE);
         viewHolder.mChevron.setRotation(expanded ? 90 : -90);
   }
