@@ -37,7 +37,7 @@ class GetOemProvisioningCustomizationsTask : OnboardingTask<
         >() {
     override val contract = GetOemProvisioningCustomizationsContract
     override suspend fun runTask(
-        context: Context, input: GetOemProvisioningCustomizationsInput
+        input: GetOemProvisioningCustomizationsInput
     ): OemProvisioningCustomizations =
         OemProvisioningCustomizations(CustomUserConsentDetails.CustomUserConsentNotRequired)
 }
