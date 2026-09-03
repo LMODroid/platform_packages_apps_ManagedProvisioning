@@ -68,7 +68,7 @@
     <string name="default_owned_device_username" msgid="3915120202811807955">"Потребител на служебното устройство"</string>
     <string name="setup_work_device" msgid="6003988351437862369">"Служебното устройство се настройва…"</string>
     <string name="device_doesnt_allow_encryption_contact_admin" msgid="410347019947997299">"Това устройство <xliff:g id="DEVICE_NAME">%1$s</xliff:g> не позволява шифроване, което е необходимо за настройването. За помощ се обърнете към системния си администратор."</string>
-    <string name="stop_setup_reset_device_question" msgid="2323844935990001069">"Искате ли да спрете настройването на <xliff:g id="DEVICE_NAME">%1$s</xliff:g> и да възстановите фабричните настройки на устройството?"</string>
+    <string name="stop_setup_reset_device_question" msgid="2323844935990001069">"Спиране на настройването на <xliff:g id="DEVICE_NAME">%1$s</xliff:g> и възстановяване на фабричните настройки?"</string>
     <string name="this_will_reset_take_back_first_screen" msgid="5881727570968119259">"С това действие ще се възстановят фабричните настройки на устройството ви <xliff:g id="DEVICE_NAME">%1$s</xliff:g> и ще се върнете на първия екран"</string>
     <string name="device_owner_cancel_message" msgid="2529288571742712065">"Искате ли да спрете настройването и да изтриете данните на устройството си?"</string>
     <string name="device_owner_cancel_cancel" msgid="1052951540909389275">"Отказ"</string>

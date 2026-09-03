@@ -69,7 +69,7 @@
     <string name="setup_work_device" msgid="6003988351437862369">"직장 기기 설정 중…"</string>
     <string name="device_doesnt_allow_encryption_contact_admin" msgid="410347019947997299">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> 기기에서 설정에 필요한 암호화를 허용하지 않습니다. 도움이 필요하면 IT 관리자에게 문의하세요."</string>
     <string name="stop_setup_reset_device_question" msgid="2323844935990001069">"설정을 중지하고 <xliff:g id="DEVICE_NAME">%1$s</xliff:g> 기기를 재설정하시겠습니까?"</string>
-    <string name="this_will_reset_take_back_first_screen" msgid="5881727570968119259">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> 기기가 재설정되고 처음 화면으로 돌아감"</string>
+    <string name="this_will_reset_take_back_first_screen" msgid="5881727570968119259">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> 기기가 재설정되고 처음 화면으로 돌아갑니다."</string>
     <string name="device_owner_cancel_message" msgid="2529288571742712065">"설정을 중단하고 기기 데이터를 삭제하시겠습니까?"</string>
     <string name="device_owner_cancel_cancel" msgid="1052951540909389275">"취소"</string>
     <string name="device_owner_error_ok" msgid="2002250763093787051">"확인"</string>

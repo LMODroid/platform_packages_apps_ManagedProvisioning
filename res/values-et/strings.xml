@@ -69,7 +69,7 @@
     <string name="setup_work_device" msgid="6003988351437862369">"Tööseadme seadistamine …"</string>
     <string name="device_doesnt_allow_encryption_contact_admin" msgid="410347019947997299">"Seade <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ei luba krüpteerimist, mis on seadistamiseks vajalik. Abi saamiseks võtke ühendust IT-administraatoriga."</string>
     <string name="stop_setup_reset_device_question" msgid="2323844935990001069">"Kas peatada seadistamine ja lähtestada <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
-    <string name="this_will_reset_take_back_first_screen" msgid="5881727570968119259">"See lähtestab seadme <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ja teid viiakse tagasi esimesele ekraanikuvale"</string>
+    <string name="this_will_reset_take_back_first_screen" msgid="5881727570968119259">"See lähtestab seadme <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ja suunab teid tagasi esimesele ekraanikuvale."</string>
     <string name="device_owner_cancel_message" msgid="2529288571742712065">"Kas peatada seadistamine ja kustutada seadme andmed?"</string>
     <string name="device_owner_cancel_cancel" msgid="1052951540909389275">"Tühista"</string>
     <string name="device_owner_error_ok" msgid="2002250763093787051">"Ok"</string>
