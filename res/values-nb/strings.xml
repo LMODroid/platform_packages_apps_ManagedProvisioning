@@ -69,7 +69,7 @@
     <string name="setup_work_device" msgid="6003988351437862369">"Konfigurerer jobbenheten …"</string>
     <string name="device_doesnt_allow_encryption_contact_admin" msgid="410347019947997299">"Denne <xliff:g id="DEVICE_NAME">%1$s</xliff:g>-enheten tillater ikke kryptering, noe som kreves for konfigurering. Kontakt IT-administratoren for å få hjelp."</string>
     <string name="stop_setup_reset_device_question" msgid="2323844935990001069">"Vil du stoppe konfigureringen og tilbakestille <xliff:g id="DEVICE_NAME">%1$s</xliff:g>-enheten?"</string>
-    <string name="this_will_reset_take_back_first_screen" msgid="5881727570968119259">"Dette tilbakestiller <xliff:g id="DEVICE_NAME">%1$s</xliff:g>-enheten, og du blir ført tilbake til den første skjermen"</string>
+    <string name="this_will_reset_take_back_first_screen" msgid="5881727570968119259">"Da blir <xliff:g id="DEVICE_NAME">%1$s</xliff:g>-enheten tilbakestilt, og du kommer tilbake til den første skjermen"</string>
     <string name="device_owner_cancel_message" msgid="2529288571742712065">"Vil du stoppe konfigureringen og slette dataene på enheten?"</string>
     <string name="device_owner_cancel_cancel" msgid="1052951540909389275">"Avbryt"</string>
     <string name="device_owner_error_ok" msgid="2002250763093787051">"OK"</string>

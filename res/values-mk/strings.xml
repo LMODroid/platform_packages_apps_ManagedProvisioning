@@ -68,7 +68,7 @@
     <string name="default_owned_device_username" msgid="3915120202811807955">"Корисник на работен уред"</string>
     <string name="setup_work_device" msgid="6003988351437862369">"Се поставува работен уред…"</string>
     <string name="device_doesnt_allow_encryption_contact_admin" msgid="410347019947997299">"Овој <xliff:g id="DEVICE_NAME">%1$s</xliff:g> не дозволува шифрирање, а тоа е потребно за поставување. За помош, контактирајте со вашиот IT-администратор."</string>
-    <string name="stop_setup_reset_device_question" msgid="2323844935990001069">"Да се стопира поставувањето и да се ресетира <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
+    <string name="stop_setup_reset_device_question" msgid="2323844935990001069">"Да се сопрe поставувањето и да се ресетира <xliff:g id="DEVICE_NAME">%1$s</xliff:g>?"</string>
     <string name="this_will_reset_take_back_first_screen" msgid="5881727570968119259">"Со ова ќе се ресетира вашиот <xliff:g id="DEVICE_NAME">%1$s</xliff:g> и ќе се врати на првиот екран"</string>
     <string name="device_owner_cancel_message" msgid="2529288571742712065">"Дали да се запре поставувањето и да се избришат податоците на уредот?"</string>
     <string name="device_owner_cancel_cancel" msgid="1052951540909389275">"Откажи"</string>

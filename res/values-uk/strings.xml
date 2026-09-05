@@ -68,7 +68,7 @@
     <string name="default_owned_device_username" msgid="3915120202811807955">"Користувач робочого пристрою"</string>
     <string name="setup_work_device" msgid="6003988351437862369">"Налаштування робочого пристрою…"</string>
     <string name="device_doesnt_allow_encryption_contact_admin" msgid="410347019947997299">"Пристрій \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" не підтримує шифрування, необхідне для налаштування. Зверніться по допомогу до системного адміністратора."</string>
-    <string name="stop_setup_reset_device_question" msgid="2323844935990001069">"Зупинити налаштування та скинути параметри пристрою \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"?"</string>
+    <string name="stop_setup_reset_device_question" msgid="2323844935990001069">"Зупинити налаштування й скинути параметри пристрою \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"?"</string>
     <string name="this_will_reset_take_back_first_screen" msgid="5881727570968119259">"Параметри пристрою \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" буде скинуто, і ви повернетеся на перший екран"</string>
     <string name="device_owner_cancel_message" msgid="2529288571742712065">"Припинити налаштування та стерти дані пристрою?"</string>
     <string name="device_owner_cancel_cancel" msgid="1052951540909389275">"Скасувати"</string>
